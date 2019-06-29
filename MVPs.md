@@ -27,3 +27,14 @@
 * Team Members will have a stress profile aggregating all submitted data for the team member
 * Stress Profiles will use data visualization for display of distribution
 
+## 6. Communication Sample
+* Account holder can input a writing sample for analysis
+* Samples are organized by date drafted (as opposed to date input into watchdog)
+* Samples can be viewed individually with a breakdown of their report from Watson AI
+
+## 7. Performance Sample
+* Account holder can input a performance sample for reference alongside the stress profile.
+* Performance samples are organized by date produced (as opposed to date input into watchdog)
+* Performance can be classified by account holder on a scale of 1-5 (1 being low performance, 5 being high)
+* Performance sample will have title, description, and notes.
+
