@@ -5,3 +5,4 @@ Welcome to the watchdog wiki!
 * [Technologies](https://github.com/BCrawfordScott/watchdog/wiki/technologies)
 * [Schema](https://github.com/BCrawfordScott/watchdog/wiki/schema)
 * [Sample State](https://github.com/BCrawfordScott/watchdog/wiki/samplestate)
+* [Routes](https://github.com/BCrawfordScott/watchdog/wiki/routes)
